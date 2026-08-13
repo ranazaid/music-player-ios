@@ -1,0 +1,65 @@
+{
+  "tones": [
+    { "id": "tone-sunrise", "frequencies": [261.63, 329.63, 392.0], "duration": 34.0 },
+    { "id": "tone-drift", "frequencies": [220.0, 261.63, 329.63], "duration": 28.0 },
+    { "id": "tone-horizon", "frequencies": [293.66, 369.99, 440.0], "duration": 36.0 },
+    { "id": "tone-ember", "frequencies": [246.94, 311.13, 369.99], "duration": 26.0 },
+    { "id": "tone-tide", "frequencies": [196.0, 246.94, 293.66], "duration": 40.0 },
+    { "id": "tone-night", "frequencies": [174.61, 220.0, 261.63], "duration": 30.0 }
+  ],
+  "albums": [
+    {
+      "id": "album-neon-monsoon",
+      "title": "Neon Monsoon",
+      "artist": "Cassette Skyline",
+      "artworkSeed": 7,
+      "tracks": [
+        { "id": "t01", "title": "Rooftop Rain", "toneID": "tone-drift" },
+        { "id": "t02", "title": "Vapour Trails", "toneID": "tone-sunrise" },
+        { "id": "t03", "title": "Static Bloom", "toneID": "tone-ember" },
+        { "id": "t04", "title": "Last Bus Home", "toneID": "tone-night" }
+      ]
+    },
+    {
+      "id": "album-paper-planets",
+      "title": "Paper Planets",
+      "artist": "Mira Vale",
+      "artworkSeed": 21,
+      "tracks": [
+        { "id": "t05", "title": "Fold the Sky", "toneID": "tone-horizon" },
+        { "id": "t06", "title": "Orbit of Small Things", "toneID": "tone-tide" },
+        { "id": "t07", "title": "Paper Planets", "toneID": "tone-sunrise" },
+        { "id": "t08", "title": "Gravity, Gently", "toneID": "tone-drift" }
+      ]
+    },
+    {
+      "id": "album-low-tide-radio",
+      "title": "Low Tide Radio",
+      "artist": "The Glass Harbour",
+      "artworkSeed": 3,
+      "tracks": [
+        { "id": "t09", "title": "Saltwater FM", "toneID": "tone-tide" },
+        { "id": "t10", "title": "Driftwood Signal", "toneID": "tone-night" },
+        { "id": "t11", "title": "Pier Lights", "toneID": "tone-ember" },
+        { "id": "t12", "title": "Undertow", "toneID": "tone-horizon" }
+      ]
+    },
+    {
+      "id": "album-midnight-arithmetic",
+      "title": "Midnight Arithmetic",
+      "artist": "Northline",
+      "artworkSeed": 14,
+      "tracks": [
+        { "id": "t13", "title": "Counting Streetlamps", "toneID": "tone-night" },
+        { "id": "t14", "title": "Divide by Dawn", "toneID": "tone-sunrise" },
+        { "id": "t15", "title": "Square Roots", "toneID": "tone-ember" },
+        { "id": "t16", "title": "Remainders", "toneID": "tone-drift" }
+      ]
+    }
+  ],
+  "playlists": [
+    { "id": "pl-late-night", "name": "Late Night Focus", "trackIDs": ["t13", "t04", "t10", "t08", "t15"] },
+    { "id": "pl-morning", "name": "Morning Commute", "trackIDs": ["t02", "t07", "t14", "t05"] },
+    { "id": "pl-coastal", "name": "Coastal Drive", "trackIDs": ["t09", "t12", "t06", "t11", "t01"] }
+  ]
+}
